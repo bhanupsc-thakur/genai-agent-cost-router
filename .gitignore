@@ -1,0 +1,6 @@
+.nvkey
+.env
+*.env
+__pycache__/
+runs/*/traces.jsonl
+runs/mock/
