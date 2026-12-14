@@ -1,7 +1,8 @@
 .nvkey
 .env
 *.env
+.venv/
 __pycache__/
-
+.pytest_cache/
 runs/mock/
 runs/

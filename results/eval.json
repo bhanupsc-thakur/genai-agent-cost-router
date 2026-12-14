@@ -1,54 +1,129 @@
 {
-  "n_shots": 14,
+  "n_shots": 30,
+  "n_both_ok": 26,
+  "cheap_blocked_test": 4,
+  "rescued_by_premium_test": 0,
+  "mean_judge_cu_per_call": 9.07,
   "policies": {
     "all_premium": {
-      "cu": 3303.0,
-      "quality": 7.07,
+      "cu": 7077.9,
+      "image_cu": 7077.9,
+      "verifier_cu": 0.0,
+      "quality": 7.1,
+      "clean_quality": 8.19,
+      "completion_rate": 0.867,
       "premium_share": 1.0,
       "cost_vs_premium_pct": 0.0,
-      "quality_delta": 0.0
+      "quality_delta": 0.0,
+      "clean_quality_delta": 0.0
     },
     "all_cheap": {
-      "cu": 132.1,
-      "quality": 6.64,
+      "cu": 283.1,
+      "image_cu": 283.1,
+      "verifier_cu": 0.0,
+      "quality": 6.97,
+      "clean_quality": 8.04,
+      "completion_rate": 0.867,
       "premium_share": 0.0,
       "cost_vs_premium_pct": -96.0,
-      "quality_delta": -0.43
+      "quality_delta": -0.13,
+      "clean_quality_delta": -0.15
     },
     "importance>=4": {
-      "cu": 2623.5,
-      "quality": 7.14,
-      "premium_share": 0.79,
-      "cost_vs_premium_pct": -20.6,
-      "quality_delta": 0.07
+      "cu": 4586.5,
+      "image_cu": 4586.5,
+      "verifier_cu": 0.0,
+      "quality": 6.93,
+      "clean_quality": 8.0,
+      "completion_rate": 0.867,
+      "premium_share": 0.63,
+      "cost_vs_premium_pct": -35.2,
+      "quality_delta": -0.17,
+      "clean_quality_delta": -0.19
     },
     "learned": {
-      "cu": 132.1,
-      "quality": 6.64,
-      "premium_share": 0.0,
-      "cost_vs_premium_pct": -96.0,
-      "quality_delta": -0.43
+      "cu": 2548.0,
+      "image_cu": 2548.0,
+      "verifier_cu": 0.0,
+      "quality": 7.03,
+      "clean_quality": 8.12,
+      "completion_rate": 0.867,
+      "premium_share": 0.33,
+      "cost_vs_premium_pct": -64.0,
+      "quality_delta": -0.07,
+      "clean_quality_delta": -0.07
+    },
+    "prompt_features": {
+      "cu": 2548.0,
+      "image_cu": 2548.0,
+      "verifier_cu": 0.0,
+      "quality": 7.03,
+      "clean_quality": 8.12,
+      "completion_rate": 0.867,
+      "premium_share": 0.33,
+      "cost_vs_premium_pct": -64.0,
+      "quality_delta": -0.07,
+      "clean_quality_delta": -0.07
+    },
+    "cascade_filter_only": {
+      "cu": 1226.8,
+      "image_cu": 1226.8,
+      "verifier_cu": 0.0,
+      "quality": 6.97,
+      "clean_quality": 8.04,
+      "completion_rate": 0.867,
+      "premium_share": 0.13,
+      "cost_vs_premium_pct": -82.7,
+      "quality_delta": -0.13,
+      "clean_quality_delta": -0.15
+    },
+    "cascade_reliability": {
+      "cu": 1934.5,
+      "image_cu": 1698.7,
+      "verifier_cu": 235.8,
+      "quality": 7.23,
+      "clean_quality": 8.35,
+      "completion_rate": 0.867,
+      "premium_share": 0.2,
+      "cost_vs_premium_pct": -72.7,
+      "quality_delta": 0.13,
+      "clean_quality_delta": 0.16
     },
     "learned_tau+0.40": {
-      "cu": 585.1,
-      "quality": 6.57,
-      "premium_share": 0.14,
-      "cost_vs_premium_pct": -82.3,
-      "quality_delta": -0.5
+      "cu": 1415.6,
+      "image_cu": 1415.6,
+      "verifier_cu": 0.0,
+      "quality": 7.0,
+      "clean_quality": 8.08,
+      "completion_rate": 0.867,
+      "premium_share": 0.17,
+      "cost_vs_premium_pct": -80.0,
+      "quality_delta": -0.1,
+      "clean_quality_delta": -0.11
     },
     "learned_tau+0.15": {
-      "cu": 1944.1,
-      "quality": 6.86,
-      "premium_share": 0.57,
-      "cost_vs_premium_pct": -41.1,
-      "quality_delta": -0.21
+      "cu": 2548.0,
+      "image_cu": 2548.0,
+      "verifier_cu": 0.0,
+      "quality": 7.03,
+      "clean_quality": 8.12,
+      "completion_rate": 0.867,
+      "premium_share": 0.33,
+      "cost_vs_premium_pct": -64.0,
+      "quality_delta": -0.07,
+      "clean_quality_delta": -0.07
     },
     "learned_tau+0.00": {
-      "cu": 2397.0,
-      "quality": 6.93,
-      "premium_share": 0.71,
-      "cost_vs_premium_pct": -27.4,
-      "quality_delta": -0.14
+      "cu": 4813.0,
+      "image_cu": 4813.0,
+      "verifier_cu": 0.0,
+      "quality": 7.07,
+      "clean_quality": 8.15,
+      "completion_rate": 0.867,
+      "premium_share": 0.67,
+      "cost_vs_premium_pct": -32.0,
+      "quality_delta": -0.03,
+      "clean_quality_delta": -0.04
     }
   }
 }

@@ -1,35 +1,52 @@
 {
-  "tau": 1.0,
+  "tau": 0.25,
+  "train_both_ok_n": 38,
   "per_category": {
     "establishing": {
-      "n": 5,
-      "mean_uplift": 0.2,
+      "n": 6,
+      "mean_uplift": 0.0,
+      "se": 0.26,
       "tier": "cheap"
     },
     "character": {
-      "n": 9,
-      "mean_uplift": 0.11,
-      "tier": "cheap"
+      "n": 6,
+      "mean_uplift": 0.33,
+      "se": 0.33,
+      "tier": "premium"
     },
     "action": {
-      "n": 6,
-      "mean_uplift": -0.5,
+      "n": 7,
+      "mean_uplift": -0.14,
+      "se": 0.26,
       "tier": "cheap"
     },
     "detail": {
-      "n": 6,
-      "mean_uplift": -0.67,
+      "n": 7,
+      "mean_uplift": 0.0,
+      "se": 0.44,
       "tier": "cheap"
     },
     "transition": {
-      "n": 6,
-      "mean_uplift": 0.17,
+      "n": 7,
+      "mean_uplift": -0.29,
+      "se": 0.29,
       "tier": "cheap"
     },
     "title": {
-      "n": 6,
-      "mean_uplift": 0.5,
-      "tier": "cheap"
+      "n": 5,
+      "mean_uplift": 0.8,
+      "se": 0.73,
+      "tier": "premium"
+    }
+  },
+  "per_feature": {
+    "no_requested_text": {
+      "n": 33,
+      "mean_uplift": -0.03
+    },
+    "requested_text": {
+      "n": 5,
+      "mean_uplift": 0.8
     }
   }
 }

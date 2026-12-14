@@ -1,9 +1,13 @@
-{"brief_id": "train0", "shots": 7, "skipped": 2}
-{"brief_id": "train1", "shots": 7, "skipped": 0}
-{"brief_id": "train2", "shots": 7, "skipped": 0}
-{"brief_id": "train3", "shots": 7, "skipped": 0}
-{"brief_id": "train4", "shots": 7, "skipped": 1}
-{"brief_id": "train5", "shots": 7, "skipped": 1}
-{"brief_id": "test0", "shots": 7, "skipped": 7}
-{"brief_id": "test1", "shots": 7, "skipped": 0}
-{"brief_id": "test2", "shots": 7, "skipped": 0}
+{"brief_id": "train0", "split": "train", "shots": 6, "cheap_blocked": 2, "premium_blocked": 2, "rescued_by_premium": 0, "skipped": 2}
+{"brief_id": "train1", "split": "train", "shots": 6, "cheap_blocked": 0, "premium_blocked": 0, "rescued_by_premium": 0, "skipped": 0}
+{"brief_id": "train2", "split": "train", "shots": 6, "cheap_blocked": 1, "premium_blocked": 1, "rescued_by_premium": 0, "skipped": 1}
+{"brief_id": "train3", "split": "train", "shots": 6, "cheap_blocked": 0, "premium_blocked": 0, "rescued_by_premium": 0, "skipped": 0}
+{"brief_id": "train4", "split": "train", "shots": 6, "cheap_blocked": 0, "premium_blocked": 0, "rescued_by_premium": 0, "skipped": 0}
+{"brief_id": "train5", "split": "train", "shots": 6, "cheap_blocked": 6, "premium_blocked": 6, "rescued_by_premium": 0, "skipped": 6}
+{"brief_id": "train6", "split": "train", "shots": 6, "cheap_blocked": 0, "premium_blocked": 0, "rescued_by_premium": 0, "skipped": 0}
+{"brief_id": "train7", "split": "train", "shots": 6, "cheap_blocked": 1, "premium_blocked": 1, "rescued_by_premium": 0, "skipped": 1}
+{"brief_id": "test0", "split": "test", "shots": 6, "cheap_blocked": 0, "premium_blocked": 0, "rescued_by_premium": 0, "skipped": 0}
+{"brief_id": "test1", "split": "test", "shots": 6, "cheap_blocked": 2, "premium_blocked": 2, "rescued_by_premium": 0, "skipped": 2}
+{"brief_id": "test2", "split": "test", "shots": 6, "cheap_blocked": 0, "premium_blocked": 0, "rescued_by_premium": 0, "skipped": 0}
+{"brief_id": "test3", "split": "test", "shots": 6, "cheap_blocked": 2, "premium_blocked": 2, "rescued_by_premium": 0, "skipped": 2}
+{"brief_id": "test4", "split": "test", "shots": 6, "cheap_blocked": 0, "premium_blocked": 0, "rescued_by_premium": 0, "skipped": 0}

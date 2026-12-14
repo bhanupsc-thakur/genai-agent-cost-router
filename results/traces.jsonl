@@ -1,351 +1,452 @@
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.842, "tokens": 888, "cu": 2.664, "mock": false, "ts": 1797213334.9256241}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train0", "shot": 1, "ts": 1797213336.1575184}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train0", "shot": 1, "ts": 1797213337.388934}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train0", "shot": 1, "ts": 1797213339.0173676}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train0", "shot": 2, "ts": 1797213339.8092337}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train0", "shot": 2, "ts": 1797213341.0762413}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train0", "shot": 2, "ts": 1797213341.8515623}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.323, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 3, "ts": 1797213345.1753173}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.818, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 3, "ts": 1797213349.9932272}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 3.012, "tokens": 658, "cu": 7.896, "mock": false, "ts": 1797213353.0117512}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.907, "tokens": 652, "cu": 7.824, "mock": false, "ts": 1797213354.9242554}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 8.026, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 4, "ts": 1797213362.9506094}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 9.593, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 4, "ts": 1797213372.5436149}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.869, "tokens": 660, "cu": 7.92, "mock": false, "ts": 1797213374.419588}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.049, "tokens": 691, "cu": 8.292, "mock": false, "ts": 1797213376.4741528}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.254, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 5, "ts": 1797213380.7282078}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.857, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 5, "ts": 1797213386.5857604}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.916, "tokens": 658, "cu": 7.896, "mock": false, "ts": 1797213388.5069473}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.89, "tokens": 680, "cu": 8.16, "mock": false, "ts": 1797213390.402341}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.343, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 6, "ts": 1797213395.7454827}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 10.845, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 6, "ts": 1797213406.5903177}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.243, "tokens": 651, "cu": 7.812, "mock": false, "ts": 1797213408.8380883}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.818, "tokens": 668, "cu": 8.016, "mock": false, "ts": 1797213410.6617658}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 14.542, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 7, "ts": 1797213425.2039535}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.506, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 7, "ts": 1797213431.710127}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.853, "tokens": 669, "cu": 8.028, "mock": false, "ts": 1797213433.568431}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.848, "tokens": 645, "cu": 7.74, "mock": false, "ts": 1797213435.42137}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.906, "tokens": 915, "cu": 2.745, "mock": false, "ts": 1797213441.3282738}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 48.977, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 1, "ts": 1797213490.305194}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 13.375, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 1, "ts": 1797213503.6802857}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.31, "tokens": 717, "cu": 8.604, "mock": false, "ts": 1797213505.9969218}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.784, "tokens": 734, "cu": 8.808, "mock": false, "ts": 1797213508.7869887}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.366, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 2, "ts": 1797213512.15283}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.756, "tokens": 827, "cu": 2.481, "mock": false, "ts": 1797213531.9272552}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.372, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 1, "ts": 1797213535.3001664}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.773, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 2, "ts": 1797213538.7020037}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.404, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 1, "ts": 1797213540.7040863}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 10.051, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 3, "ts": 1797213541.9812183}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.605, "tokens": 676, "cu": 8.112, "mock": false, "ts": 1797213542.3160782}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.659, "tokens": 697, "cu": 8.364, "mock": false, "ts": 1797213544.984766}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.672, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 2, "ts": 1797213545.3739324}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.45, "tokens": 631, "cu": 7.572, "mock": false, "ts": 1797213546.830497}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.99, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 4, "ts": 1797213548.974643}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.492, "tokens": 686, "cu": 8.232, "mock": false, "ts": 1797213549.3289306}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.883, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 3, "ts": 1797213549.8648381}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.68, "tokens": 644, "cu": 7.728, "mock": false, "ts": 1797213551.5534663}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.433, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 5, "ts": 1797213552.7622588}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.935, "tokens": 660, "cu": 7.92, "mock": false, "ts": 1797213553.4939773}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.676, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 4, "ts": 1797213554.6504958}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.937, "tokens": 670, "cu": 8.04, "mock": false, "ts": 1797213556.5934396}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.294, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 6, "ts": 1797213556.7885284}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.172, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797213558.7715254}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.937, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 5, "ts": 1797213559.6991367}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.889, "tokens": 658, "cu": 7.896, "mock": false, "ts": 1797213561.5943236}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.721, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 7, "ts": 1797213562.4925418}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.163, "tokens": 635, "cu": 7.62, "mock": false, "ts": 1797213563.7639847}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.637, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 6, "ts": 1797213564.4256353}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.378, "tokens": 689, "cu": 8.268, "mock": false, "ts": 1797213566.8093486}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.023, "tokens": 689, "cu": 8.268, "mock": false, "ts": 1797213568.8382328}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.895, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 7, "ts": 1797213569.387456}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.89, "tokens": 636, "cu": 7.632, "mock": false, "ts": 1797213571.2854981}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.068, "tokens": 663, "cu": 7.956, "mock": false, "ts": 1797213573.3597589}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.894, "tokens": 841, "cu": 2.523, "mock": false, "ts": 1797213579.2546399}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.702, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 1, "ts": 1797213582.9572573}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.293, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 2, "ts": 1797213586.549318}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.33, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 1, "ts": 1797213588.2874796}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 10.686, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 3, "ts": 1797213589.9434335}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.501, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 2, "ts": 1797213593.0500436}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.667, "tokens": 699, "cu": 8.388, "mock": false, "ts": 1797213594.7232656}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.915, "tokens": 690, "cu": 8.28, "mock": false, "ts": 1797213596.6444566}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.769, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 3, "ts": 1797213597.7129014}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.845, "tokens": 651, "cu": 7.812, "mock": false, "ts": 1797213599.5637157}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.159, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 4, "ts": 1797213599.8035293}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.905, "tokens": 672, "cu": 8.064, "mock": false, "ts": 1797213601.4760098}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 18.932, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797213607.225534}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.841, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797213609.0726144}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 8.075, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 5, "ts": 1797213609.5511677}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 12.269, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 4, "ts": 1797213612.0730686}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.925, "tokens": 647, "cu": 7.764, "mock": false, "ts": 1797213615.0041444}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.826, "tokens": 662, "cu": 7.944, "mock": false, "ts": 1797213616.8372242}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 11.219, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 7, "ts": 1797213628.0563188}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.621, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 7, "ts": 1797213636.6771903}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.963, "tokens": 639, "cu": 7.668, "mock": false, "ts": 1797213638.646275}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.896, "tokens": 643, "cu": 7.716, "mock": false, "ts": 1797213640.550361}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 56.384, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 5, "ts": 1797213665.9351525}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.359, "tokens": 657, "cu": 7.884, "mock": false, "ts": 1797213668.300478}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.563, "tokens": 652, "cu": 7.824, "mock": false, "ts": 1797213670.8684473}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 145.684, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 6, "ts": 1797213754.7573047}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.981, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 6, "ts": 1797213759.7384865}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.941, "tokens": 635, "cu": 7.62, "mock": false, "ts": 1797213761.6874819}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.586, "tokens": 627, "cu": 7.524, "mock": false, "ts": 1797213763.2791119}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 6.573, "tokens": 949, "cu": 2.847, "mock": false, "ts": 1797213769.8541842}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 9.283, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 2, "ts": 1797213779.1391053}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 13.383, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 3, "ts": 1797213783.2399912}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.064, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 2, "ts": 1797213784.2034135}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.365, "tokens": 720, "cu": 8.64, "mock": false, "ts": 1797213786.5749567}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.043, "tokens": 664, "cu": 7.968, "mock": false, "ts": 1797213788.623933}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.349, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 3, "ts": 1797213789.58947}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.908, "tokens": 668, "cu": 8.016, "mock": false, "ts": 1797213791.5025067}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.111, "tokens": 658, "cu": 7.896, "mock": false, "ts": 1797213793.6201198}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.475, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 4, "ts": 1797213796.0987673}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.076, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 4, "ts": 1797213801.1749663}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.185, "tokens": 682, "cu": 8.184, "mock": false, "ts": 1797213803.365985}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.942, "tokens": 661, "cu": 7.932, "mock": false, "ts": 1797213805.3154058}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 14.739, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 5, "ts": 1797213808.359054}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.587, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 5, "ts": 1797213813.9462178}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.665, "tokens": 685, "cu": 8.22, "mock": false, "ts": 1797213816.6173995}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.309, "tokens": 710, "cu": 8.52, "mock": false, "ts": 1797213818.9342844}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 18.565, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 6, "ts": 1797213823.8807762}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 8.278, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 7, "ts": 1797213827.2129083}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.455, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 6, "ts": 1797213829.3360913}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.008, "tokens": 668, "cu": 8.016, "mock": false, "ts": 1797213831.3511064}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.934, "tokens": 674, "cu": 8.088, "mock": false, "ts": 1797213833.2911758}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.148, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 7, "ts": 1797213834.3610446}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 3.299, "tokens": 707, "cu": 8.484, "mock": false, "ts": 1797213837.6658695}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.295, "tokens": 725, "cu": 8.7, "mock": false, "ts": 1797213839.9662492}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 96.675, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 1, "ts": 1797213866.5301595}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 12.654, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 1, "ts": 1797213879.184639}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.966, "tokens": 688, "cu": 8.256, "mock": false, "ts": 1797213882.1560733}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.02, "tokens": 672, "cu": 8.064, "mock": false, "ts": 1797213884.1817563}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.352, "tokens": 724, "cu": 2.172, "mock": false, "ts": 1797213888.5357344}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.17, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 2, "ts": 1797213894.7077575}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.52, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 2, "ts": 1797213901.2274194}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 13.019, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 1, "ts": 1797213901.5552473}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.716, "tokens": 649, "cu": 7.788, "mock": false, "ts": 1797213902.9478495}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.117, "tokens": 641, "cu": 7.692, "mock": false, "ts": 1797213905.07014}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.446, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 1, "ts": 1797213907.0010228}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.251, "tokens": 652, "cu": 7.824, "mock": false, "ts": 1797213909.2597668}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 4.16, "tokens": 676, "cu": 8.112, "mock": false, "ts": 1797213913.4252305}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train4", "shot": 3, "ts": 1797213956.1032379}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 54.762, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 4, "ts": 1797213959.832506}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 49.24, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 5, "ts": 1797213962.665587}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.607, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 4, "ts": 1797213964.4400103}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.583, "tokens": 623, "cu": 7.476, "mock": false, "ts": 1797213966.0285175}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.129, "tokens": 607, "cu": 7.284, "mock": false, "ts": 1797213968.1640291}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.663, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 5, "ts": 1797213970.3291717}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.223, "tokens": 624, "cu": 7.488, "mock": false, "ts": 1797213972.5573924}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.059, "tokens": 629, "cu": 7.548, "mock": false, "ts": 1797213974.6221461}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 10.902, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 7, "ts": 1797213985.5242686}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.694, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 7, "ts": 1797213994.2181468}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.602, "tokens": 619, "cu": 7.428, "mock": false, "ts": 1797213995.8260484}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.518, "tokens": 612, "cu": 7.344, "mock": false, "ts": 1797213997.3516295}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train4", "shot": 3, "ts": 1797214005.126087}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 61.484, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 6, "ts": 1797214029.648321}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.498, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 6, "ts": 1797214036.146328}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.749, "tokens": 634, "cu": 7.608, "mock": false, "ts": 1797214037.9017959}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.575, "tokens": 638, "cu": 7.656, "mock": false, "ts": 1797214039.4820402}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train4", "shot": 3, "ts": 1797214102.4648235}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.501, "tokens": 861, "cu": 2.583, "mock": false, "ts": 1797214106.9664898}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.64, "cu": 9.437, "mock": false, "brief_id": "train5", "shot": 1, "ts": 1797214114.6067958}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 14.828, "cu": 9.437, "mock": false, "brief_id": "train5", "shot": 2, "ts": 1797214121.7961004}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 18.577, "cu": 9.437, "mock": false, "brief_id": "train5", "shot": 3, "ts": 1797214125.545632}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 11.558, "cu": 235.93, "mock": false, "brief_id": "train5", "shot": 1, "ts": 1797214126.1645849}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.625, "tokens": 663, "cu": 7.956, "mock": false, "ts": 1797214128.7954195}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.255, "tokens": 678, "cu": 8.136, "mock": false, "ts": 1797214131.0562387}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 9.589, "cu": 235.93, "mock": false, "brief_id": "train5", "shot": 2, "ts": 1797214131.384784}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.749, "tokens": 662, "cu": 7.944, "mock": false, "ts": 1797214133.139512}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.271, "tokens": 659, "cu": 7.908, "mock": false, "ts": 1797214135.4161854}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train5", "shot": 4, "ts": 1797214140.9599142}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 17.229, "cu": 235.93, "mock": false, "brief_id": "train5", "shot": 3, "ts": 1797214142.7744088}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.924, "tokens": 688, "cu": 8.256, "mock": false, "ts": 1797214145.7032242}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.094, "tokens": 658, "cu": 7.896, "mock": false, "ts": 1797214147.8029764}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 16.909, "cu": 9.437, "mock": false, "brief_id": "train5", "shot": 5, "ts": 1797214152.3249161}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train5", "shot": 4, "ts": 1797214153.3325865}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 8.835, "cu": 9.437, "mock": false, "brief_id": "train5", "shot": 6, "ts": 1797214156.638775}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "train5", "shot": 4, "ts": 1797214161.7046692}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 17.726, "cu": 235.93, "mock": false, "brief_id": "train5", "shot": 5, "ts": 1797214170.0507963}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 8.359, "cu": 9.437, "mock": false, "brief_id": "train5", "shot": 7, "ts": 1797214170.0637875}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.546, "tokens": 647, "cu": 7.764, "mock": false, "ts": 1797214171.6028473}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.818, "tokens": 642, "cu": 7.704, "mock": false, "ts": 1797214173.426772}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 18.882, "cu": 235.93, "mock": false, "brief_id": "train5", "shot": 6, "ts": 1797214175.5213556}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.079, "tokens": 693, "cu": 8.316, "mock": false, "ts": 1797214177.6055872}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.609, "tokens": 693, "cu": 8.316, "mock": false, "ts": 1797214180.2210343}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 11.617, "cu": 235.93, "mock": false, "brief_id": "train5", "shot": 7, "ts": 1797214181.68109}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.921, "tokens": 684, "cu": 8.208, "mock": false, "ts": 1797214183.6086926}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.525, "tokens": 678, "cu": 8.136, "mock": false, "ts": 1797214186.1392615}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.249, "tokens": 777, "cu": 2.331, "mock": false, "ts": 1797214190.3895423}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 1, "ts": 1797214191.1059358}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 3, "ts": 1797214191.7000558}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 2, "ts": 1797214192.285404}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 1, "ts": 1797214192.9360456}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 3, "ts": 1797214193.5295138}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 2, "ts": 1797214193.95269}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 1, "ts": 1797214194.6015644}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 3, "ts": 1797214195.1891418}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 2, "ts": 1797214195.7700636}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 4, "ts": 1797214196.3197188}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 5, "ts": 1797214196.7290618}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 6, "ts": 1797214197.295966}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 4, "ts": 1797214197.687693}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 5, "ts": 1797214198.2542942}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 6, "ts": 1797214198.6624856}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 4, "ts": 1797214199.0534728}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 5, "ts": 1797214199.4768682}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 6, "ts": 1797214199.868091}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 7, "ts": 1797214200.3213174}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 7, "ts": 1797214234.3560364}
-{"kind": "image_error", "tier": "cheap", "finish": "CONTENT_FILTERED", "brief_id": "test0", "shot": 7, "ts": 1797214326.852017}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 3.926, "tokens": 751, "cu": 2.253, "mock": false, "ts": 1797214330.7784734}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 13.264, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 2, "ts": 1797214344.044134}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 11.812, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 2, "ts": 1797214355.856416}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.87, "tokens": 652, "cu": 7.824, "mock": false, "ts": 1797214357.7320852}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.848, "tokens": 651, "cu": 7.812, "mock": false, "ts": 1797214359.5856159}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 55.609, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 1, "ts": 1797214386.3879507}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 58.965, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 3, "ts": 1797214389.7472878}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.442, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 1, "ts": 1797214391.830361}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.253, "tokens": 646, "cu": 7.752, "mock": false, "ts": 1797214394.090101}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.658, "tokens": 665, "cu": 7.98, "mock": false, "ts": 1797214395.7543168}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.624, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 3, "ts": 1797214396.3711283}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.137, "tokens": 659, "cu": 7.908, "mock": false, "ts": 1797214398.5141606}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.012, "tokens": 630, "cu": 7.56, "mock": false, "ts": 1797214400.5433393}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 8.223, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 5, "ts": 1797214403.9777915}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 8.772, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 6, "ts": 1797214409.3159661}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.457, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 5, "ts": 1797214412.4344938}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 54.203, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 4, "ts": 1797214413.7888036}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.633, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797214414.0729268}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.099, "tokens": 644, "cu": 7.728, "mock": false, "ts": 1797214416.1779246}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.841, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 6, "ts": 1797214418.1574578}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.463, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 7, "ts": 1797214422.6414187}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 9.96, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 4, "ts": 1797214423.7487106}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.632, "tokens": 650, "cu": 7.8, "mock": false, "ts": 1797214425.3871152}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.889, "tokens": 641, "cu": 7.692, "mock": false, "ts": 1797214427.2816796}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.442, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 7, "ts": 1797214428.0832107}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.212, "tokens": 653, "cu": 7.836, "mock": false, "ts": 1797214430.3021822}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 13.509, "tokens": 628, "cu": 7.536, "mock": false, "ts": 1797214431.67241}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.318, "tokens": 669, "cu": 8.028, "mock": false, "ts": 1797214432.6256282}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.246, "tokens": 616, "cu": 7.392, "mock": false, "ts": 1797214433.924372}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.238, "tokens": 728, "cu": 2.184, "mock": false, "ts": 1797214438.163198}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.59, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 2, "ts": 1797214444.7551653}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 10.743, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 1, "ts": 1797214448.9070244}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.591, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 2, "ts": 1797214450.345913}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.719, "tokens": 666, "cu": 7.992, "mock": false, "ts": 1797214452.0702791}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 14.691, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 3, "ts": 1797214452.8573072}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.772, "tokens": 653, "cu": 7.836, "mock": false, "ts": 1797214453.848802}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 9.081, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 4, "ts": 1797214462.929655}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 17.203, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 1, "ts": 1797214466.110178}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.274, "tokens": 710, "cu": 8.52, "mock": false, "ts": 1797214468.390503}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 5.625, "tokens": 689, "cu": 8.268, "mock": false, "ts": 1797214474.0217586}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 21.931, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 3, "ts": 1797214474.7884583}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.782, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797214476.5771694}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.836, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 5, "ts": 1797214478.8576114}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.621, "tokens": 648, "cu": 7.776, "mock": false, "ts": 1797214479.2036948}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 16.779, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 4, "ts": 1797214479.7090795}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.965, "tokens": 649, "cu": 7.788, "mock": false, "ts": 1797214481.6802592}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.482, "tokens": 675, "cu": 8.1, "mock": false, "ts": 1797214484.16837}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.368, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 6, "ts": 1797214485.571944}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 12.333, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 5, "ts": 1797214491.1911218}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.008, "tokens": 639, "cu": 7.668, "mock": false, "ts": 1797214493.2055666}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 9.337, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 7, "ts": 1797214493.5056505}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.968, "tokens": 624, "cu": 7.488, "mock": false, "ts": 1797214495.1795218}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 14.719, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 6, "ts": 1797214500.2912328}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.615, "tokens": 624, "cu": 7.488, "mock": false, "ts": 1797214501.9116764}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.589, "tokens": 636, "cu": 7.632, "mock": false, "ts": 1797214503.506261}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 49.675, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 7, "ts": 1797214543.1803553}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.175, "tokens": 638, "cu": 7.656, "mock": false, "ts": 1797214545.361274}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.007, "tokens": 643, "cu": 7.716, "mock": false, "ts": 1797214547.3742034}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.619, "tokens": 527, "cu": 6.324, "mock": false, "ts": 1797214630.114726}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.642, "tokens": 537, "cu": 6.444, "mock": false, "ts": 1797214631.7606757}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.921, "tokens": 526, "cu": 6.312, "mock": false, "ts": 1797214633.6984053}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.357, "tokens": 531, "cu": 6.372, "mock": false, "ts": 1797214636.0590346}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.486, "tokens": 525, "cu": 6.3, "mock": false, "ts": 1797214637.5483785}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 48.81, "tokens": 511, "cu": 6.132, "mock": false, "ts": 1797214686.3651915}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.585, "tokens": 505, "cu": 6.06, "mock": false, "ts": 1797214687.9540873}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.383, "tokens": 511, "cu": 6.132, "mock": false, "ts": 1797214690.3512337}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 44.94, "tokens": 521, "cu": 6.252, "mock": false, "ts": 1797214735.2966957}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.493, "tokens": 506, "cu": 6.072, "mock": false, "ts": 1797214736.796111}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.678, "tokens": 532, "cu": 6.384, "mock": false, "ts": 1797214738.4821222}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.731, "tokens": 543, "cu": 6.516, "mock": false, "ts": 1797214740.2170484}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.002, "tokens": 523, "cu": 6.276, "mock": false, "ts": 1797214742.234858}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.226, "tokens": 514, "cu": 6.168, "mock": false, "ts": 1797214744.464382}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.66, "tokens": 501, "cu": 6.012, "mock": false, "ts": 1797214746.128481}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.354, "tokens": 526, "cu": 6.312, "mock": false, "ts": 1797214747.4891264}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.848, "tokens": 544, "cu": 6.528, "mock": false, "ts": 1797214749.3401198}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.702, "tokens": 536, "cu": 6.432, "mock": false, "ts": 1797214751.0523021}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.8, "tokens": 511, "cu": 6.132, "mock": false, "ts": 1797214752.856408}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.475, "tokens": 519, "cu": 6.228, "mock": false, "ts": 1797214754.335561}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.397, "tokens": 594, "cu": 7.128, "mock": false, "ts": 1797214756.7400746}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.569, "tokens": 589, "cu": 7.068, "mock": false, "ts": 1797214759.3142662}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.277, "tokens": 557, "cu": 6.684, "mock": false, "ts": 1797214761.6096838}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.616, "tokens": 510, "cu": 6.12, "mock": false, "ts": 1797214763.2341866}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.293, "tokens": 515, "cu": 6.18, "mock": false, "ts": 1797214764.531517}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.228, "tokens": 561, "cu": 6.732, "mock": false, "ts": 1797214766.7672648}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.247, "tokens": 574, "cu": 6.888, "mock": false, "ts": 1797214769.0186794}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.581, "tokens": 552, "cu": 6.624, "mock": false, "ts": 1797214770.6104941}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.082, "tokens": 532, "cu": 6.384, "mock": false, "ts": 1797214772.6971169}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.119, "tokens": 558, "cu": 6.696, "mock": false, "ts": 1797214774.8200936}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.644, "tokens": 544, "cu": 6.528, "mock": false, "ts": 1797214776.4721155}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.824, "tokens": 516, "cu": 6.192, "mock": false, "ts": 1797214778.3002424}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.957, "tokens": 521, "cu": 6.252, "mock": false, "ts": 1797214780.267047}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.018, "tokens": 498, "cu": 5.976, "mock": false, "ts": 1797214782.2886646}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 3.172, "tokens": 548, "cu": 6.576, "mock": false, "ts": 1797214785.4646516}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.267, "tokens": 529, "cu": 6.348, "mock": false, "ts": 1797214786.7422209}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.511, "tokens": 521, "cu": 6.252, "mock": false, "ts": 1797214788.2566886}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.548, "tokens": 522, "cu": 6.264, "mock": false, "ts": 1797214789.816087}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.954, "tokens": 509, "cu": 6.108, "mock": false, "ts": 1797214791.7756214}
-{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.863, "tokens": 492, "cu": 5.904, "mock": false, "ts": 1797214793.6423757}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.795, "tokens": 679, "cu": 8.148, "mock": false, "ts": 1797214795.4446814}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.616, "tokens": 658, "cu": 7.896, "mock": false, "ts": 1797214797.0645707}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.785, "tokens": 665, "cu": 7.98, "mock": false, "ts": 1797214798.8613536}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.875, "tokens": 724, "cu": 8.688, "mock": false, "ts": 1797214800.7407672}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.781, "tokens": 659, "cu": 7.908, "mock": false, "ts": 1797214802.5272462}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.914, "tokens": 689, "cu": 8.268, "mock": false, "ts": 1797214804.4483583}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.949, "tokens": 675, "cu": 8.1, "mock": false, "ts": 1797214807.4017327}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.377, "tokens": 688, "cu": 8.256, "mock": false, "ts": 1797214809.7902129}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.089, "tokens": 677, "cu": 8.124, "mock": false, "ts": 1797214811.8834}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.736, "tokens": 639, "cu": 7.668, "mock": false, "ts": 1797214813.6235254}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.877, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797214815.5090377}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.213, "tokens": 666, "cu": 7.992, "mock": false, "ts": 1797214817.7258224}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.982, "tokens": 670, "cu": 8.04, "mock": false, "ts": 1797214819.7183897}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.262, "tokens": 654, "cu": 7.848, "mock": false, "ts": 1797214821.9847062}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.762, "tokens": 657, "cu": 7.884, "mock": false, "ts": 1797214823.7515051}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.06, "tokens": 663, "cu": 7.956, "mock": false, "ts": 1797214825.8199854}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.845, "tokens": 669, "cu": 8.028, "mock": false, "ts": 1797214827.6686096}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.785, "tokens": 640, "cu": 7.68, "mock": false, "ts": 1797214829.4639544}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 10.623, "tokens": 607, "cu": 7.284, "mock": false, "ts": 1797214840.0924175}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.56, "tokens": 637, "cu": 7.644, "mock": false, "ts": 1797214841.6565979}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.467, "tokens": 682, "cu": 8.184, "mock": false, "ts": 1797214844.1364875}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.347, "tokens": 683, "cu": 8.196, "mock": false, "ts": 1797214846.4886234}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.855, "tokens": 687, "cu": 8.244, "mock": false, "ts": 1797214848.3543155}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.617, "tokens": 657, "cu": 7.884, "mock": false, "ts": 1797214849.975912}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.927, "tokens": 629, "cu": 7.548, "mock": false, "ts": 1797214851.9069629}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.216, "tokens": 698, "cu": 8.376, "mock": false, "ts": 1797214854.1300662}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.172, "tokens": 669, "cu": 8.028, "mock": false, "ts": 1797214856.3061657}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.215, "tokens": 696, "cu": 8.352, "mock": false, "ts": 1797214858.5327835}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.931, "tokens": 673, "cu": 8.076, "mock": false, "ts": 1797214860.4690468}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.253, "tokens": 681, "cu": 8.172, "mock": false, "ts": 1797214862.7280085}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.33, "tokens": 650, "cu": 7.8, "mock": false, "ts": 1797214865.065783}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.168, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797214867.2374597}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.198, "tokens": 671, "cu": 8.052, "mock": false, "ts": 1797214869.4464705}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.068, "tokens": 633, "cu": 7.596, "mock": false, "ts": 1797214871.5190635}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.829, "tokens": 622, "cu": 7.464, "mock": false, "ts": 1797214873.356146}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.661, "tokens": 655, "cu": 7.86, "mock": false, "ts": 1797214875.0238438}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.433, "tokens": 689, "cu": 8.268, "mock": false, "ts": 1797214877.4636583}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.869, "tokens": 679, "cu": 8.148, "mock": false, "ts": 1797214879.3488789}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.18, "tokens": 624, "cu": 7.488, "mock": false, "ts": 1797214881.5328896}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.031, "tokens": 653, "cu": 7.836, "mock": false, "ts": 1797214883.5687973}
-{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.832, "tokens": 806, "cu": 2.418, "mock": false, "ts": 1797214895.8132095}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.735, "cu": 235.93, "mock": false, "ts": 1797214900.5495126}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.34, "tokens": 665, "cu": 7.98, "mock": false, "ts": 1797214902.895905}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 15.583, "cu": 9.437, "mock": false, "ts": 1797214918.4791756}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.914, "tokens": 672, "cu": 8.064, "mock": false, "ts": 1797214920.3990085}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 17.237, "cu": 9.437, "mock": false, "ts": 1797214937.6363618}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.037, "tokens": 652, "cu": 7.824, "mock": false, "ts": 1797214939.6789715}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 9.946, "cu": 9.437, "mock": false, "ts": 1797214949.6253679}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.935, "tokens": 648, "cu": 7.776, "mock": false, "ts": 1797214951.5660021}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.749, "cu": 235.93, "mock": false, "ts": 1797214956.3154309}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.365, "tokens": 626, "cu": 7.512, "mock": false, "ts": 1797214957.6850271}
-{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.475, "cu": 9.437, "mock": false, "ts": 1797214964.160164}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.169, "tokens": 656, "cu": 7.872, "mock": false, "ts": 1797214966.335386}
-{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 10.755, "cu": 235.93, "mock": false, "ts": 1797214977.0903213}
-{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.038, "tokens": 670, "cu": 8.04, "mock": false, "ts": 1797214979.1336613}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.163, "tokens": 928, "cu": 2.784, "mock": false, "ts": 1797273499.429475}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 1, "ts": 1797273504.966634}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.387, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 2, "ts": 1797273508.390699}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 1, "ts": 1797273509.2623549}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.327, "tokens": 775, "cu": 9.3, "mock": false, "ts": 1797273509.728318}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 1, "ts": 1797273510.9531898}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.048, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 2, "ts": 1797273516.560956}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 1, "ts": 1797273517.5285828}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.566, "tokens": 773, "cu": 9.276, "mock": false, "ts": 1797273518.1388521}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 3, "ts": 1797273525.3933408}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 9.504, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 4, "ts": 1797273529.19008}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 3, "ts": 1797273529.6732259}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.252, "tokens": 756, "cu": 9.072, "mock": false, "ts": 1797273530.452079}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 3, "ts": 1797273533.168412}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.121, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 4, "ts": 1797273538.4336388}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train0", "shot": 3, "ts": 1797273538.928871}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.638, "tokens": 761, "cu": 9.132, "mock": false, "ts": 1797273540.0824919}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.456, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 5, "ts": 1797273546.457515}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.866, "tokens": 752, "cu": 9.024, "mock": false, "ts": 1797273548.331705}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.953, "cu": 9.437, "mock": false, "brief_id": "train0", "shot": 6, "ts": 1797273549.512353}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.202, "tokens": 767, "cu": 9.204, "mock": false, "ts": 1797273551.0895529}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.442, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 5, "ts": 1797273553.780805}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.315, "tokens": 750, "cu": 9.0, "mock": false, "ts": 1797273555.105721}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.728, "cu": 235.93, "mock": false, "brief_id": "train0", "shot": 6, "ts": 1797273559.173494}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.636, "tokens": 765, "cu": 9.18, "mock": false, "ts": 1797273560.81986}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 6.448, "tokens": 864, "cu": 2.592, "mock": false, "ts": 1797273567.270539}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.85, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 2, "ts": 1797273573.678529}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.372, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 1, "ts": 1797273574.645822}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.53, "tokens": 768, "cu": 9.216, "mock": false, "ts": 1797273575.221039}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.242, "tokens": 731, "cu": 8.772, "mock": false, "ts": 1797273576.487741}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.471, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 2, "ts": 1797273582.277426}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.717, "tokens": 773, "cu": 9.276, "mock": false, "ts": 1797273584.007266}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.583, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 1, "ts": 1797273586.942187}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.32, "tokens": 729, "cu": 8.748, "mock": false, "ts": 1797273588.273983}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.505, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 3, "ts": 1797273588.515585}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.986, "tokens": 745, "cu": 8.94, "mock": false, "ts": 1797273592.0491378}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.902, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 4, "ts": 1797273594.415679}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.717, "tokens": 768, "cu": 9.216, "mock": false, "ts": 1797273596.146359}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.202, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 3, "ts": 1797273597.256533}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.415, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797273599.116079}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.741, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 4, "ts": 1797273601.893932}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.036, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 5, "ts": 1797273602.294486}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.735, "tokens": 766, "cu": 9.192, "mock": false, "ts": 1797273603.641236}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.389, "tokens": 737, "cu": 8.844, "mock": false, "ts": 1797273604.850914}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.366, "cu": 9.437, "mock": false, "brief_id": "train1", "shot": 6, "ts": 1797273610.387151}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.427, "tokens": 750, "cu": 9.0, "mock": false, "ts": 1797273611.827265}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.624, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 5, "ts": 1797273612.197619}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.025, "cu": 235.93, "mock": false, "brief_id": "train1", "shot": 6, "ts": 1797273616.983528}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.168, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797273618.1645281}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 13.565, "tokens": 737, "cu": 8.844, "mock": false, "ts": 1797273627.07148}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 6.547, "tokens": 973, "cu": 2.919, "mock": false, "ts": 1797273633.621891}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.758, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 1, "ts": 1797273641.389102}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.543, "tokens": 776, "cu": 9.312, "mock": false, "ts": 1797273642.945195}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.895, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 1, "ts": 1797273647.8504052}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.689, "tokens": 771, "cu": 9.252, "mock": false, "ts": 1797273649.548034}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.62, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 3, "ts": 1797273654.173512}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.358, "tokens": 780, "cu": 9.36, "mock": false, "ts": 1797273655.541557}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train2", "shot": 2, "ts": 1797273668.547374}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train2", "shot": 2, "ts": 1797273669.566242}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 14.372, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 3, "ts": 1797273670.114655}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.438, "tokens": 786, "cu": 9.432, "mock": false, "ts": 1797273673.098192}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train2", "shot": 2, "ts": 1797273675.507445}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train2", "shot": 2, "ts": 1797273676.4900212}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.359, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 4, "ts": 1797273676.574136}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.468, "tokens": 782, "cu": 9.384, "mock": false, "ts": 1797273680.078398}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.163, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 5, "ts": 1797273681.2271821}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.27, "tokens": 790, "cu": 9.48, "mock": false, "ts": 1797273682.984836}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.536, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 4, "ts": 1797273685.700601}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.122, "tokens": 786, "cu": 9.432, "mock": false, "ts": 1797273686.834193}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.96, "cu": 9.437, "mock": false, "brief_id": "train2", "shot": 6, "ts": 1797273691.2286599}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.521, "tokens": 776, "cu": 9.312, "mock": false, "ts": 1797273692.75911}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 12.237, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 5, "ts": 1797273695.507709}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.315, "tokens": 786, "cu": 9.432, "mock": false, "ts": 1797273696.829661}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 13.262, "cu": 235.93, "mock": false, "brief_id": "train2", "shot": 6, "ts": 1797273706.0574248}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.901, "tokens": 774, "cu": 9.288, "mock": false, "ts": 1797273707.970907}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.766, "tokens": 833, "cu": 2.499, "mock": false, "ts": 1797273712.741086}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.918, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 1, "ts": 1797273716.665438}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.603, "tokens": 743, "cu": 8.916, "mock": false, "ts": 1797273718.275591}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.731, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 2, "ts": 1797273720.028466}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.929, "tokens": 744, "cu": 8.928, "mock": false, "ts": 1797273721.9658308}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.196, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 1, "ts": 1797273723.4779992}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.138, "tokens": 743, "cu": 8.916, "mock": false, "ts": 1797273724.660005}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.56, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 2, "ts": 1797273728.531326}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.217, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 3, "ts": 1797273730.298157}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.173, "tokens": 740, "cu": 8.88, "mock": false, "ts": 1797273731.4834251}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 3.592, "tokens": 744, "cu": 8.928, "mock": false, "ts": 1797273732.138773}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.964, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 4, "ts": 1797273739.3902268}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.465, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 3, "ts": 1797273740.332607}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.137, "tokens": 745, "cu": 8.94, "mock": false, "ts": 1797273743.093399}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.482, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 5, "ts": 1797273746.5809028}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.415, "tokens": 745, "cu": 8.94, "mock": false, "ts": 1797273748.008366}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.335, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 5, "ts": 1797273752.486232}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.164, "tokens": 745, "cu": 8.94, "mock": false, "ts": 1797273753.656737}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.222, "cu": 9.437, "mock": false, "brief_id": "train3", "shot": 6, "ts": 1797273758.2695522}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.295, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797273759.573226}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 20.33, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797273759.73329}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 9.375, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 6, "ts": 1797273769.212735}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.351, "tokens": 754, "cu": 9.048, "mock": false, "ts": 1797273770.5766242}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 12.098, "cu": 235.93, "mock": false, "brief_id": "train3", "shot": 4, "ts": 1797273773.488966}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.151, "tokens": 743, "cu": 8.916, "mock": false, "ts": 1797273774.650507}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.754, "tokens": 832, "cu": 2.496, "mock": false, "ts": 1797273779.8063638}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.656, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 1, "ts": 1797273784.468957}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.016, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 2, "ts": 1797273785.380618}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.735, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797273786.215094}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.95, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797273787.984695}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.215, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 1, "ts": 1797273794.8117929}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.707, "tokens": 749, "cu": 8.988, "mock": false, "ts": 1797273796.530252}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.199, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 3, "ts": 1797273803.735602}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 16.006, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 2, "ts": 1797273805.154645}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.843, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797273805.592088}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.605, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797273806.908138}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.36, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 4, "ts": 1797273811.775268}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.19, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797273812.978187}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 9.017, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 3, "ts": 1797273815.878121}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.326, "tokens": 764, "cu": 9.168, "mock": false, "ts": 1797273817.216853}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.447, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 5, "ts": 1797273822.898303}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.492, "tokens": 754, "cu": 9.048, "mock": false, "ts": 1797273824.400656}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 13.26, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 4, "ts": 1797273826.60733}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.481, "tokens": 751, "cu": 9.012, "mock": false, "ts": 1797273828.103907}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.764, "cu": 9.437, "mock": false, "brief_id": "train4", "shot": 6, "ts": 1797273833.948017}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.418, "tokens": 754, "cu": 9.048, "mock": false, "ts": 1797273835.37879}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 13.055, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 5, "ts": 1797273837.523475}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.188, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797273838.72398}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 11.938, "cu": 235.93, "mock": false, "brief_id": "train4", "shot": 6, "ts": 1797273847.454853}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.307, "tokens": 755, "cu": 9.06, "mock": false, "ts": 1797273848.774192}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.876, "tokens": 862, "cu": 2.586, "mock": false, "ts": 1797273854.8979158}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 1, "ts": 1797273856.3511739}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 2, "ts": 1797273857.926949}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 2, "ts": 1797273862.392944}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 1, "ts": 1797273862.393764}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 2, "ts": 1797273870.7144861}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 1, "ts": 1797273871.158732}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 2, "ts": 1797273877.03553}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 1, "ts": 1797273877.404441}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 3, "ts": 1797273880.130806}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 4, "ts": 1797273881.030335}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 3, "ts": 1797273881.4745321}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 3, "ts": 1797273884.9278111}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 4, "ts": 1797273886.579654}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 3, "ts": 1797273889.987513}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 4, "ts": 1797273890.416925}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 5, "ts": 1797273894.035011}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 5, "ts": 1797273895.4668338}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 4, "ts": 1797273896.642557}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 6, "ts": 1797273899.769623}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 5, "ts": 1797273901.724813}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 6, "ts": 1797273902.0492458}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 5, "ts": 1797273908.490035}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 6, "ts": 1797273913.186651}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train5", "shot": 6, "ts": 1797273918.4452322}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.255, "tokens": 858, "cu": 2.574, "mock": false, "ts": 1797273923.7028632}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 7.045, "cu": 9.437, "mock": false, "brief_id": "train6", "shot": 1, "ts": 1797273930.754345}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.61, "cu": 9.437, "mock": false, "brief_id": "train6", "shot": 2, "ts": 1797273930.874014}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.362, "tokens": 761, "cu": 9.132, "mock": false, "ts": 1797273932.1293492}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.412, "tokens": 761, "cu": 9.132, "mock": false, "ts": 1797273933.731484}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.524, "cu": 235.93, "mock": false, "brief_id": "train6", "shot": 1, "ts": 1797273939.398485}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.195, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797273940.603521}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.924, "cu": 235.93, "mock": false, "brief_id": "train6", "shot": 2, "ts": 1797273944.355693}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.177, "tokens": 762, "cu": 9.144, "mock": false, "ts": 1797273945.5455549}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.592, "cu": 9.437, "mock": false, "brief_id": "train6", "shot": 3, "ts": 1797273946.56011}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.862, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797273949.34082}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.52, "cu": 9.437, "mock": false, "brief_id": "train6", "shot": 4, "ts": 1797273949.4475222}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.337, "tokens": 744, "cu": 8.928, "mock": false, "ts": 1797273952.232409}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 8.471, "cu": 235.93, "mock": false, "brief_id": "train6", "shot": 4, "ts": 1797273960.927501}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.603, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797273962.5427232}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.437, "cu": 9.437, "mock": false, "brief_id": "train6", "shot": 5, "ts": 1797273965.983019}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.158, "tokens": 752, "cu": 9.024, "mock": false, "ts": 1797273967.148791}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 12.82, "cu": 235.93, "mock": false, "brief_id": "train6", "shot": 5, "ts": 1797273980.370838}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.231, "tokens": 749, "cu": 8.988, "mock": false, "ts": 1797273981.613379}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 35.887, "cu": 235.93, "mock": false, "brief_id": "train6", "shot": 3, "ts": 1797273985.234154}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.016, "cu": 9.437, "mock": false, "brief_id": "train6", "shot": 6, "ts": 1797273985.9581928}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.035, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797273987.282064}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.451, "tokens": 752, "cu": 9.024, "mock": false, "ts": 1797273988.250838}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.061, "cu": 235.93, "mock": false, "brief_id": "train6", "shot": 6, "ts": 1797273994.417842}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.4, "tokens": 745, "cu": 8.94, "mock": false, "ts": 1797273995.833938}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.162, "tokens": 846, "cu": 2.538, "mock": false, "ts": 1797274001.150551}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train7", "shot": 1, "ts": 1797274003.605551}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train7", "shot": 1, "ts": 1797274005.5505521}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.646, "cu": 9.437, "mock": false, "brief_id": "train7", "shot": 2, "ts": 1797274006.3582551}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train7", "shot": 1, "ts": 1797274007.627887}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.709, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274009.077715}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "train7", "shot": 1, "ts": 1797274014.152388}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.976, "cu": 235.93, "mock": false, "brief_id": "train7", "shot": 2, "ts": 1797274018.453411}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.59, "cu": 9.437, "mock": false, "brief_id": "train7", "shot": 3, "ts": 1797274018.74749}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.284, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274019.7507179}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.713, "tokens": 752, "cu": 9.024, "mock": false, "ts": 1797274021.729023}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.502, "cu": 9.437, "mock": false, "brief_id": "train7", "shot": 4, "ts": 1797274026.0744371}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.395, "tokens": 742, "cu": 8.904, "mock": false, "ts": 1797274027.481536}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 11.435, "cu": 235.93, "mock": false, "brief_id": "train7", "shot": 3, "ts": 1797274034.560686}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.395, "tokens": 754, "cu": 9.048, "mock": false, "ts": 1797274035.9654}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 11.604, "cu": 235.93, "mock": false, "brief_id": "train7", "shot": 4, "ts": 1797274039.249133}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.521, "cu": 9.437, "mock": false, "brief_id": "train7", "shot": 5, "ts": 1797274039.647093}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.348, "tokens": 741, "cu": 8.892, "mock": false, "ts": 1797274040.6117618}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.109, "tokens": 743, "cu": 8.916, "mock": false, "ts": 1797274042.925072}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.558, "cu": 9.437, "mock": false, "brief_id": "train7", "shot": 6, "ts": 1797274046.93371}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.377, "tokens": 744, "cu": 8.928, "mock": false, "ts": 1797274048.321887}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.083, "cu": 235.93, "mock": false, "brief_id": "train7", "shot": 5, "ts": 1797274049.0115142}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.382, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797274051.429043}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.54, "cu": 235.93, "mock": false, "brief_id": "train7", "shot": 6, "ts": 1797274054.0405068}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.474, "tokens": 743, "cu": 8.916, "mock": false, "ts": 1797274055.524929}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 3.989, "tokens": 789, "cu": 2.367, "mock": false, "ts": 1797274059.595038}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.556, "cu": 9.437, "mock": false, "brief_id": "test0", "shot": 2, "ts": 1797274065.709116}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.684, "cu": 9.437, "mock": false, "brief_id": "test0", "shot": 1, "ts": 1797274066.284374}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.265, "tokens": 754, "cu": 9.048, "mock": false, "ts": 1797274066.983055}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.734, "tokens": 756, "cu": 9.072, "mock": false, "ts": 1797274069.0065129}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.901, "cu": 235.93, "mock": false, "brief_id": "test0", "shot": 2, "ts": 1797274074.732386}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.712, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797274076.457094}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.465, "cu": 235.93, "mock": false, "brief_id": "test0", "shot": 1, "ts": 1797274076.852331}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.165, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797274079.1800268}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.276, "cu": 9.437, "mock": false, "brief_id": "test0", "shot": 3, "ts": 1797274080.7398982}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.357, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797274082.48036}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.861, "cu": 9.437, "mock": false, "brief_id": "test0", "shot": 4, "ts": 1797274084.434989}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.291, "tokens": 751, "cu": 9.012, "mock": false, "ts": 1797274085.7392151}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.794, "cu": 235.93, "mock": false, "brief_id": "test0", "shot": 3, "ts": 1797274087.475599}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.658, "tokens": 755, "cu": 9.06, "mock": false, "ts": 1797274089.215952}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 6.141, "cu": 235.93, "mock": false, "brief_id": "test0", "shot": 4, "ts": 1797274092.147846}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.528, "tokens": 751, "cu": 9.012, "mock": false, "ts": 1797274093.6880698}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.572, "cu": 9.437, "mock": false, "brief_id": "test0", "shot": 5, "ts": 1797274093.7945442}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.106, "tokens": 740, "cu": 8.88, "mock": false, "ts": 1797274097.3746738}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.675, "cu": 9.437, "mock": false, "brief_id": "test0", "shot": 6, "ts": 1797274097.393632}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.801, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274100.7292008}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.575, "cu": 235.93, "mock": false, "brief_id": "test0", "shot": 5, "ts": 1797274101.957759}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.471, "tokens": 742, "cu": 8.904, "mock": false, "ts": 1797274103.756928}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.464, "cu": 235.93, "mock": false, "brief_id": "test0", "shot": 6, "ts": 1797274106.198858}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.949, "tokens": 751, "cu": 9.012, "mock": false, "ts": 1797274108.15857}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.833, "tokens": 922, "cu": 2.766, "mock": false, "ts": 1797274113.996384}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 1, "ts": 1797274118.50332}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 2, "ts": 1797274119.4821372}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 1, "ts": 1797274120.434984}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 2, "ts": 1797274121.368556}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 1, "ts": 1797274122.770404}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 2, "ts": 1797274124.235758}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 1, "ts": 1797274125.790782}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test1", "shot": 2, "ts": 1797274127.412659}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.725, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 3, "ts": 1797274134.554741}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.699, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797274136.266297}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.967, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 4, "ts": 1797274136.349874}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.823, "tokens": 764, "cu": 9.168, "mock": false, "ts": 1797274139.645383}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.542, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 3, "ts": 1797274140.814956}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.304, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 4, "ts": 1797274144.955174}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.74, "tokens": 756, "cu": 9.072, "mock": false, "ts": 1797274146.707813}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.984, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 5, "ts": 1797274150.6955369}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.458, "tokens": 755, "cu": 9.06, "mock": false, "ts": 1797274152.1641338}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 11.952, "tokens": 757, "cu": 9.084, "mock": false, "ts": 1797274153.153562}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.501, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 5, "ts": 1797274156.768697}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.425, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797274158.204885}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.908, "cu": 9.437, "mock": false, "brief_id": "test1", "shot": 6, "ts": 1797274160.7256699}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.323, "tokens": 762, "cu": 9.144, "mock": false, "ts": 1797274162.0598762}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.81, "cu": 235.93, "mock": false, "brief_id": "test1", "shot": 6, "ts": 1797274167.102356}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.581, "tokens": 762, "cu": 9.144, "mock": false, "ts": 1797274168.6911948}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 6.368, "tokens": 892, "cu": 2.676, "mock": false, "ts": 1797274175.061259}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.514, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 1, "ts": 1797274178.581064}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.046, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 2, "ts": 1797274179.663867}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.351, "tokens": 755, "cu": 9.06, "mock": false, "ts": 1797274179.9427269}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.152, "tokens": 750, "cu": 9.0, "mock": false, "ts": 1797274182.297249}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.795, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 1, "ts": 1797274186.499552}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.255, "tokens": 751, "cu": 9.012, "mock": false, "ts": 1797274187.7663739}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.48, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 2, "ts": 1797274188.736416}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.512, "tokens": 751, "cu": 9.012, "mock": false, "ts": 1797274192.13042}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.532, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 3, "ts": 1797274192.603688}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.331, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 4, "ts": 1797274195.4659982}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.374, "tokens": 749, "cu": 8.988, "mock": false, "ts": 1797274196.848022}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 7.762, "tokens": 763, "cu": 9.156, "mock": false, "ts": 1797274201.449725}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.316, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 4, "ts": 1797274202.3491242}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.823, "tokens": 745, "cu": 8.94, "mock": false, "ts": 1797274204.829709}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.262, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 3, "ts": 1797274206.7179148}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.476, "tokens": 765, "cu": 9.18, "mock": false, "ts": 1797274208.2066581}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 6.555, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 5, "ts": 1797274211.391828}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.832, "cu": 9.437, "mock": false, "brief_id": "test2", "shot": 6, "ts": 1797274213.121001}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.765, "tokens": 751, "cu": 9.012, "mock": false, "ts": 1797274213.169817}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.022, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 5, "ts": 1797274219.711881}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.0, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274221.7240372}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 19.55, "tokens": 755, "cu": 9.06, "mock": false, "ts": 1797274232.681364}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.168, "cu": 235.93, "mock": false, "brief_id": "test2", "shot": 6, "ts": 1797274237.8542578}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 4.511, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274242.376565}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.957, "tokens": 874, "cu": 2.622, "mock": false, "ts": 1797274247.3387}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 2, "ts": 1797274251.375576}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.776, "cu": 9.437, "mock": false, "brief_id": "test3", "shot": 1, "ts": 1797274252.1207418}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.67, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797274254.597261}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 2, "ts": 1797274256.577748}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.52, "cu": 235.93, "mock": false, "brief_id": "test3", "shot": 1, "ts": 1797274260.124129}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.433, "tokens": 761, "cu": 9.132, "mock": false, "ts": 1797274261.569514}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.432, "cu": 9.437, "mock": false, "brief_id": "test3", "shot": 3, "ts": 1797274265.127413}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.456, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797274266.595283}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.821, "cu": 235.93, "mock": false, "brief_id": "test3", "shot": 3, "ts": 1797274271.5200572}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.859, "tokens": 757, "cu": 9.084, "mock": false, "ts": 1797274273.392019}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.93, "cu": 9.437, "mock": false, "brief_id": "test3", "shot": 4, "ts": 1797274277.3251488}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.163, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797274278.497677}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.81, "cu": 235.93, "mock": false, "brief_id": "test3", "shot": 4, "ts": 1797274283.699629}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.385, "tokens": 763, "cu": 9.156, "mock": false, "ts": 1797274285.092923}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 2, "ts": 1797274289.487575}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.284, "cu": 9.437, "mock": false, "brief_id": "test3", "shot": 5, "ts": 1797274290.5500228}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 2, "ts": 1797274290.6044421}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.446, "tokens": 763, "cu": 9.156, "mock": false, "ts": 1797274292.4849799}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 6, "ts": 1797274295.96984}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 6, "ts": 1797274298.046928}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.439, "cu": 235.93, "mock": false, "brief_id": "test3", "shot": 5, "ts": 1797274299.5932128}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 6, "ts": 1797274300.7755158}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.331, "tokens": 765, "cu": 9.18, "mock": false, "ts": 1797274300.9370801}
+{"kind": "image_error", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "test3", "shot": 6, "ts": 1797274302.434528}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.821, "tokens": 902, "cu": 2.706, "mock": false, "ts": 1797274307.537322}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.807, "cu": 9.437, "mock": false, "brief_id": "test4", "shot": 1, "ts": 1797274311.350237}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.532, "cu": 9.437, "mock": false, "brief_id": "test4", "shot": 2, "ts": 1797274312.6307998}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.348, "tokens": 762, "cu": 9.144, "mock": false, "ts": 1797274312.709852}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.492, "tokens": 769, "cu": 9.228, "mock": false, "ts": 1797274314.408409}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.05, "cu": 235.93, "mock": false, "brief_id": "test4", "shot": 1, "ts": 1797274319.5258398}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.623, "tokens": 754, "cu": 9.048, "mock": false, "ts": 1797274321.160935}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.958, "cu": 235.93, "mock": false, "brief_id": "test4", "shot": 2, "ts": 1797274321.986721}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.502, "tokens": 767, "cu": 9.204, "mock": false, "ts": 1797274324.220031}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.67, "cu": 9.437, "mock": false, "brief_id": "test4", "shot": 3, "ts": 1797274325.8375418}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.143, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797274326.993176}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.507, "cu": 9.437, "mock": false, "brief_id": "test4", "shot": 4, "ts": 1797274329.783436}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.289, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797274331.086981}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.484, "cu": 235.93, "mock": false, "brief_id": "test4", "shot": 3, "ts": 1797274332.893437}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.638, "tokens": 766, "cu": 9.192, "mock": false, "ts": 1797274334.544182}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 7.082, "cu": 235.93, "mock": false, "brief_id": "test4", "shot": 4, "ts": 1797274338.432224}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.98, "cu": 9.437, "mock": false, "brief_id": "test4", "shot": 5, "ts": 1797274338.528636}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.402, "tokens": 759, "cu": 9.108, "mock": false, "ts": 1797274339.842381}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.6, "tokens": 765, "cu": 9.18, "mock": false, "ts": 1797274341.5938401}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.095, "cu": 9.437, "mock": false, "brief_id": "test4", "shot": 6, "ts": 1797274346.6468391}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.143, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797274347.802593}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.759, "cu": 235.93, "mock": false, "brief_id": "test4", "shot": 5, "ts": 1797274347.865351}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.824, "tokens": 766, "cu": 9.192, "mock": false, "ts": 1797274352.59377}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.754, "cu": 235.93, "mock": false, "brief_id": "test4", "shot": 6, "ts": 1797274352.971431}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.144, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797274355.125914}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.65, "tokens": 562, "cu": 6.744, "mock": false, "ts": 1797274356.790316}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.67, "tokens": 555, "cu": 6.66, "mock": false, "ts": 1797274358.465775}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.475, "tokens": 555, "cu": 6.66, "mock": false, "ts": 1797274359.9673128}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.395, "tokens": 566, "cu": 6.792, "mock": false, "ts": 1797274361.439146}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.295, "tokens": 561, "cu": 6.732, "mock": false, "ts": 1797274363.8907452}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.365, "tokens": 542, "cu": 6.504, "mock": false, "ts": 1797274365.2683399}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.769, "tokens": 525, "cu": 6.3, "mock": false, "ts": 1797274367.224284}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.826, "tokens": 543, "cu": 6.516, "mock": false, "ts": 1797274369.066324}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.747, "tokens": 529, "cu": 6.348, "mock": false, "ts": 1797274370.820162}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.527, "tokens": 524, "cu": 6.288, "mock": false, "ts": 1797274372.3554418}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.141, "tokens": 498, "cu": 5.976, "mock": false, "ts": 1797274373.520363}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.393, "tokens": 499, "cu": 5.988, "mock": false, "ts": 1797274375.32687}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.691, "tokens": 509, "cu": 6.108, "mock": false, "ts": 1797274377.178766}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.363, "tokens": 500, "cu": 6.0, "mock": false, "ts": 1797274378.5495229}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.607, "tokens": 514, "cu": 6.168, "mock": false, "ts": 1797274380.345763}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.301, "tokens": 557, "cu": 6.684, "mock": false, "ts": 1797274381.66276}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.679, "tokens": 551, "cu": 6.612, "mock": false, "ts": 1797274383.595125}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.444, "tokens": 536, "cu": 6.432, "mock": false, "ts": 1797274385.052829}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.652, "tokens": 551, "cu": 6.612, "mock": false, "ts": 1797274386.815108}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.605, "tokens": 482, "cu": 5.784, "mock": false, "ts": 1797274388.431689}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.522, "tokens": 544, "cu": 6.528, "mock": false, "ts": 1797274389.967329}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 3.413, "tokens": 546, "cu": 6.552, "mock": false, "ts": 1797274393.413228}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.309, "tokens": 533, "cu": 6.396, "mock": false, "ts": 1797274394.7333162}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.702, "tokens": 500, "cu": 6.0, "mock": false, "ts": 1797274396.681157}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.278, "tokens": 538, "cu": 6.456, "mock": false, "ts": 1797274397.968886}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.636, "tokens": 578, "cu": 6.936, "mock": false, "ts": 1797274399.8793962}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.449, "tokens": 579, "cu": 6.948, "mock": false, "ts": 1797274401.340765}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.259, "tokens": 575, "cu": 6.9, "mock": false, "ts": 1797274402.705676}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.615, "tokens": 567, "cu": 6.804, "mock": false, "ts": 1797274404.617075}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.755, "tokens": 534, "cu": 6.408, "mock": false, "ts": 1797274406.383931}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.797, "tokens": 515, "cu": 6.18, "mock": false, "ts": 1797274408.197024}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.545, "tokens": 526, "cu": 6.312, "mock": false, "ts": 1797274409.753491}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.406, "tokens": 516, "cu": 6.192, "mock": false, "ts": 1797274411.1751978}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.222, "tokens": 525, "cu": 6.3, "mock": false, "ts": 1797274412.5418282}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.86, "tokens": 513, "cu": 6.156, "mock": false, "ts": 1797274414.7348092}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.479, "tokens": 586, "cu": 7.032, "mock": false, "ts": 1797274417.2244391}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.449, "tokens": 547, "cu": 6.564, "mock": false, "ts": 1797274418.680264}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.598, "tokens": 535, "cu": 6.42, "mock": false, "ts": 1797274420.384244}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.801, "tokens": 534, "cu": 6.408, "mock": false, "ts": 1797274422.1964428}
+{"kind": "judge_naive", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.362, "tokens": 526, "cu": 6.312, "mock": false, "ts": 1797274423.565086}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.137, "tokens": 773, "cu": 9.276, "mock": false, "ts": 1797274424.896393}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.217, "tokens": 773, "cu": 9.276, "mock": false, "ts": 1797274426.5300329}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.53, "tokens": 773, "cu": 9.276, "mock": false, "ts": 1797274428.393353}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.701, "tokens": 776, "cu": 9.312, "mock": false, "ts": 1797274430.118494}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.4, "tokens": 758, "cu": 9.096, "mock": false, "ts": 1797274431.531851}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.32, "tokens": 762, "cu": 9.144, "mock": false, "ts": 1797274433.003389}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.38, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797274434.6182091}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.82, "tokens": 757, "cu": 9.084, "mock": false, "ts": 1797274436.611028}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 14.582, "tokens": 770, "cu": 9.24, "mock": false, "ts": 1797274451.2042198}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.231, "tokens": 754, "cu": 9.048, "mock": false, "ts": 1797274452.4470809}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.628, "tokens": 750, "cu": 9.0, "mock": false, "ts": 1797274454.398852}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.818, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797274456.2292109}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.115, "tokens": 749, "cu": 8.988, "mock": false, "ts": 1797274457.3591108}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.194, "tokens": 753, "cu": 9.036, "mock": false, "ts": 1797274458.993771}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.374, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797274460.727555}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.359, "tokens": 761, "cu": 9.132, "mock": false, "ts": 1797274462.2688441}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.894, "tokens": 761, "cu": 9.132, "mock": false, "ts": 1797274464.353429}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.541, "tokens": 759, "cu": 9.108, "mock": false, "ts": 1797274465.9106078}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.668, "tokens": 768, "cu": 9.216, "mock": false, "ts": 1797274467.589102}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.233, "tokens": 734, "cu": 8.808, "mock": false, "ts": 1797274468.8281689}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.549, "tokens": 729, "cu": 8.748, "mock": false, "ts": 1797274470.697503}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.488, "tokens": 727, "cu": 8.724, "mock": false, "ts": 1797274472.19746}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.119, "tokens": 736, "cu": 8.832, "mock": false, "ts": 1797274473.382645}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.351, "tokens": 736, "cu": 8.832, "mock": false, "ts": 1797274475.1695979}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.299, "tokens": 765, "cu": 9.18, "mock": false, "ts": 1797274476.6734679}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.418, "tokens": 772, "cu": 9.264, "mock": false, "ts": 1797274478.347636}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.496, "tokens": 772, "cu": 9.264, "mock": false, "ts": 1797274479.979491}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.89, "tokens": 771, "cu": 9.252, "mock": false, "ts": 1797274481.9294631}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.421, "tokens": 779, "cu": 9.348, "mock": false, "ts": 1797274483.363101}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.812, "tokens": 745, "cu": 8.94, "mock": false, "ts": 1797274485.308797}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.445, "tokens": 747, "cu": 8.964, "mock": false, "ts": 1797274486.7687979}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.592, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274488.470368}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.724, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274490.2087739}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.232, "tokens": 739, "cu": 8.868, "mock": false, "ts": 1797274491.4531279}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.415, "tokens": 757, "cu": 9.084, "mock": false, "ts": 1797274493.189085}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.503, "tokens": 763, "cu": 9.156, "mock": false, "ts": 1797274494.831645}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.514, "tokens": 759, "cu": 9.108, "mock": false, "ts": 1797274496.397921}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 3.818, "tokens": 762, "cu": 9.144, "mock": false, "ts": 1797274500.2564118}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.391, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797274501.6578}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.506, "tokens": 767, "cu": 9.204, "mock": false, "ts": 1797274503.328495}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.54, "tokens": 847, "cu": 10.164, "mock": false, "ts": 1797274504.915668}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.63, "tokens": 852, "cu": 10.224, "mock": false, "ts": 1797274506.560149}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.489, "tokens": 880, "cu": 10.56, "mock": false, "ts": 1797274508.070463}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.525, "tokens": 891, "cu": 10.692, "mock": false, "ts": 1797274509.661618}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.456, "tokens": 859, "cu": 10.308, "mock": false, "ts": 1797274511.145545}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.016, "tokens": 861, "cu": 10.332, "mock": false, "ts": 1797274513.2594938}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.415, "tokens": 898, "cu": 10.776, "mock": false, "ts": 1797274514.6961129}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.295, "tokens": 886, "cu": 10.632, "mock": false, "ts": 1797274516.130686}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.847, "tokens": 866, "cu": 10.392, "mock": false, "ts": 1797274518.238655}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.709, "tokens": 873, "cu": 10.476, "mock": false, "ts": 1797274519.9647539}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.609, "tokens": 879, "cu": 10.548, "mock": false, "ts": 1797274521.58914}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.391, "tokens": 881, "cu": 10.572, "mock": false, "ts": 1797274522.9934652}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.452, "tokens": 879, "cu": 10.548, "mock": false, "ts": 1797274524.609378}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.666, "tokens": 885, "cu": 10.62, "mock": false, "ts": 1797274526.3784618}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.018, "tokens": 856, "cu": 10.272, "mock": false, "ts": 1797274528.419672}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.619, "tokens": 861, "cu": 10.332, "mock": false, "ts": 1797274530.0554008}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.546, "tokens": 879, "cu": 10.548, "mock": false, "ts": 1797274532.624491}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.771, "tokens": 877, "cu": 10.524, "mock": false, "ts": 1797274534.41167}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.652, "tokens": 861, "cu": 10.332, "mock": false, "ts": 1797274536.084746}
+{"kind": "judge_pairwise", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.67, "tokens": 858, "cu": 10.296, "mock": false, "ts": 1797274537.7671602}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 5.27, "tokens": 894, "cu": 2.682, "mock": false, "ts": 1797274543.0426922}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.222, "cu": 235.93, "mock": false, "brief_id": "film", "shot": 1, "ts": 1797274548.272175}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.115, "tokens": 762, "cu": 9.144, "mock": false, "ts": 1797274549.3999481}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.199, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 2, "ts": 1797274554.041962}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.142, "tokens": 763, "cu": 9.156, "mock": false, "ts": 1797274555.195959}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 4.33, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 3, "ts": 1797274559.9401238}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.136, "tokens": 759, "cu": 9.108, "mock": false, "ts": 1797274561.082206}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 5.55, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 4, "ts": 1797274567.056088}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.222, "tokens": 746, "cu": 8.952, "mock": false, "ts": 1797274568.2894342}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 4.817, "cu": 235.93, "mock": false, "brief_id": "film", "shot": 5, "ts": 1797274573.4432151}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.449, "tokens": 760, "cu": 9.12, "mock": false, "ts": 1797274574.907638}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.987, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 6, "ts": 1797274579.0059662}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.098, "tokens": 767, "cu": 9.204, "mock": false, "ts": 1797274580.11605}
+{"kind": "plan", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "latency_s": 4.108, "tokens": 896, "cu": 2.688, "mock": false, "ts": 1797288368.261663}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.459, "cu": 235.93, "mock": false, "brief_id": "film", "shot": 1, "ts": 1797288373.737278}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.277, "tokens": 759, "cu": 9.108, "mock": false, "ts": 1797288375.023415}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.65, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 2, "ts": 1797288378.951024}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.334, "tokens": 757, "cu": 9.084, "mock": false, "ts": 1797288380.293986}
+{"kind": "image", "tier": "premium", "model": "black-forest-labs/flux-3-image-klein", "latency_s": 5.228, "cu": 235.93, "mock": false, "brief_id": "film", "shot": 3, "ts": 1797288385.747757}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.387, "tokens": 759, "cu": 9.108, "mock": false, "ts": 1797288387.146422}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.779, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 4, "ts": 1797288391.0946891}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.766, "tokens": 748, "cu": 8.976, "mock": false, "ts": 1797288392.874493}
+{"kind": "image_error", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "finish": "CONTENT_FILTERED", "mock": false, "brief_id": "film", "shot": 5, "ts": 1797288395.764451}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.405, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 5, "ts": 1797288399.1745028}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 1.138, "tokens": 744, "cu": 8.928, "mock": false, "ts": 1797288400.324193}
+{"kind": "image", "tier": "cheap", "model": "black-forest-labs/flux.2-klein-4b", "latency_s": 3.386, "cu": 9.437, "mock": false, "brief_id": "film", "shot": 6, "ts": 1797288404.132065}
+{"kind": "judge_hardened", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "latency_s": 2.284, "tokens": 750, "cu": 9.0, "mock": false, "ts": 1797288406.4268632}
