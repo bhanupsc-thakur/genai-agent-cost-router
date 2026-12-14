@@ -13,6 +13,8 @@ from . import config as C
 
 MOCK = os.getenv("DOB_MOCK", "0") == "1"
 _trace_path = None
+import threading
+_lock = threading.Lock()
 
 
 def set_trace(path):
@@ -24,7 +26,7 @@ def set_trace(path):
 def trace(event: dict):
     event["ts"] = time.time()
     if _trace_path:
-        with open(_trace_path, "a") as f:
+        with _lock, open(_trace_path, "a") as f:
             f.write(json.dumps(event) + "\n")
 
 
@@ -35,17 +37,21 @@ def _key():
     return k
 
 
-def _post(url, payload, retries=4):
+def _post(url, payload, retries=5):
+    err = None
     for i in range(retries):
-        r = requests.post(url, json=payload, timeout=180, headers={
-            "Authorization": f"Bearer {_key()}", "Accept": "application/json"})
+        try:
+            r = requests.post(url, json=payload, timeout=(10, 40), headers={
+                "Authorization": f"Bearer {_key()}", "Accept": "application/json"})
+        except (requests.Timeout, requests.ConnectionError) as e:
+            err = e; time.sleep(3 * (i + 1)); continue  # hosted endpoints occasionally hang
         if r.status_code == 429 or r.status_code >= 500:
-            time.sleep(2 ** i * 3)  # free tier is ~40 RPM
+            err = r.text[:200]; time.sleep(2 ** i * 3)  # free tier is ~40 RPM
             continue
         if not r.ok:
             raise RuntimeError(f"{url} -> {r.status_code}: {r.text[:400]}")
         return r.json()
-    raise RuntimeError(f"{url} failed after {retries} retries")
+    raise RuntimeError(f"{url} failed after {retries} retries: {err}")
 
 
 # ---------------------------------------------------------------- chat / VLM
@@ -58,7 +64,7 @@ def chat(messages, model=C.PLANNER_MODEL, params_b=C.PLANNER_PARAMS_B,
     else:
         out = _post(f"{C.LLM_BASE}/chat/completions", {
             "model": model, "messages": messages, "temperature": temperature,
-            "max_tokens": max_tokens})
+            "max_tokens": max_tokens, "chat_template_kwargs": {"enable_thinking": False}})
         text = out["choices"][0]["message"]["content"] or ""
         usage = out.get("usage", {}) or {}
     toks = usage.get("prompt_tokens", 0) + usage.get("completion_tokens", 0)
@@ -76,6 +82,10 @@ def img_to_data_url(img: Image.Image, max_side=768):
 
 
 # ---------------------------------------------------------------- images
+class ImageFailed(RuntimeError):
+    pass
+
+
 def generate_image(prompt, tier, seed=0, meta=None):
     spec = C.IMAGE_TIERS[tier]
     t0 = time.time()
@@ -83,10 +93,18 @@ def generate_image(prompt, tier, seed=0, meta=None):
         img = _mock_image(prompt, tier, seed)
     else:
         payload = {"prompt": prompt, "width": C.IMG_W, "height": C.IMG_H,
-                   "seed": seed, **spec["payload"]}
-        out = _post(f"{C.GENAI_BASE}/{spec['model']}", payload)
-        b64 = out["artifacts"][0]["base64"]
-        img = Image.open(io.BytesIO(base64.b64decode(b64))).convert("RGB")
+                   **spec["payload"]}  # hosted endpoints don't accept a seed
+        img = None
+        for attempt in range(3):
+            out = _post(f"{C.GENAI_BASE}/{spec['model']}", payload)
+            art = (out.get("artifacts") or [{}])[0]
+            try:
+                img = Image.open(io.BytesIO(base64.b64decode(art.get("base64", "")))).convert("RGB")
+                break
+            except Exception:
+                trace({"kind": "image_error", "tier": tier, "finish": art.get("finishReason"), **(meta or {})})
+        if img is None:
+            raise ImageFailed(f"{tier}: no decodable image ({art.get('finishReason')})")
     trace({"kind": "image", "tier": tier, "model": spec["model"],
            "latency_s": round(time.time() - t0, 3), "cu": round(C.image_cu(tier), 3),
            "mock": MOCK, **(meta or {})})

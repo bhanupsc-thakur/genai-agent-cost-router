@@ -1,0 +1,99 @@
+{
+  "brief": "A lighthouse keeper's robot learns to paint the sea, ending at sunrise",
+  "style": "cinematic realism with warm sunrise lighting and soft volumetric fog",
+  "budget_cu": 900.0,
+  "spent_cu": 745.5,
+  "shots": [
+    {
+      "id": 1,
+      "category": "establishing",
+      "importance": 5,
+      "duration_s": 4,
+      "prompt": "A weathered stone lighthouse perched on a rugged cliff edge at night, its beacon rotating against a stormy sea. A small, rusted robot figure stands on the balcony, holding a brush, watching the dark water.",
+      "full_prompt": "A weathered stone lighthouse perched on a rugged cliff edge at night, its beacon rotating against a stormy sea. A small, rusted robot figure stands on the balcony, holding a brush, watching the dark water.. Style: cinematic realism with warm sunrise lighting and soft volumetric fog",
+      "tier": "premium",
+      "exp_uplift": 0.22000000000000003,
+      "img": "film/shot1.jpg",
+      "score": 6.0,
+      "reason": "The image depicts a weathered stone lighthouse on a rugged cliff at night with a stormy sea, a small robot on the balcony holding a brush, and cinematic realism with volumetric fog. However, the lighting is warm sunrise/sunset rather than night, contradicting the prompt's specified time and mood. The beacon is static, not rotating. These deviations from required setting and action limit adherence."
+    },
+    {
+      "id": 2,
+      "category": "character",
+      "importance": 4,
+      "duration_s": 3,
+      "prompt": "Close-up of the robot's metallic face, glowing sensor eyes adjusting to the dim light. Rain drips off its chassis as it grips a paintbrush, focused on a blank canvas propped against the lighthouse railing.",
+      "full_prompt": "Close-up of the robot's metallic face, glowing sensor eyes adjusting to the dim light. Rain drips off its chassis as it grips a paintbrush, focused on a blank canvas propped against the lighthouse railing.. Style: cinematic realism with warm sunrise lighting and soft volumetric fog",
+      "tier": "cheap",
+      "exp_uplift": 0.11,
+      "img": "film/shot2.jpg",
+      "score": 7.0,
+      "reason": "The image depicts a metallic robot with glowing eyes gripping a paintbrush and applying paint to a canvas, with water droplets on its chassis suggesting rain. The lighting is warm and cinematic with volumetric fog, matching the sunrise style. However, the lighthouse railing is not clearly visible, and the canvas appears to already have paint on it rather than being blank. The robot's face is shown in close-up, satisfying the composition requirement."
+    },
+    {
+      "id": 3,
+      "category": "action",
+      "importance": 4,
+      "duration_s": 3,
+      "prompt": "The robot dips the brush into a shimmering bucket of luminescent sea-blue paint, sweeping it across the canvas in broad, deliberate strokes. Splashes of paint fly outward, contrasting with the dark, stormy backdrop.",
+      "full_prompt": "The robot dips the brush into a shimmering bucket of luminescent sea-blue paint, sweeping it across the canvas in broad, deliberate strokes. Splashes of paint fly outward, contrasting with the dark, stormy backdrop.. Style: cinematic realism with warm sunrise lighting and soft volumetric fog",
+      "tier": "cheap",
+      "exp_uplift": -0.5,
+      "img": "film/shot3.jpg",
+      "score": 6.0,
+      "reason": "The image shows a brush dipped in blue paint with splashes on a canvas against a stormy backdrop with sunrise lighting, but it omits the robot subject entirely and lacks a visible shimmering bucket. The required robot action is missing, capping adherence at 5. Craft is strong with cinematic lighting and realistic paint dynamics."
+    },
+    {
+      "id": 4,
+      "category": "detail",
+      "importance": 3,
+      "duration_s": 2,
+      "prompt": "Extreme close-up of the canvas: thick, textured strokes of cobalt and teal paint forming the outline of crashing waves. The robot's mechanical hand steadies the brush, droplets of paint sparkling in the emerging light.",
+      "full_prompt": "Extreme close-up of the canvas: thick, textured strokes of cobalt and teal paint forming the outline of crashing waves. The robot's mechanical hand steadies the brush, droplets of paint sparkling in the emerging light.. Style: cinematic realism with warm sunrise lighting and soft volumetric fog",
+      "tier": "cheap",
+      "exp_uplift": -0.6030000000000001,
+      "img": "film/shot4.jpg",
+      "score": 8.0,
+      "reason": "The image depicts an extreme close-up of a robotic hand holding a brush, applying thick cobalt and teal paint to a canvas with visible texture and droplets. The lighting is warm and cinematic with soft highlights. However, the paint forms abstract strokes rather than a clear outline of crashing waves, and volumetric fog is not visible."
+    },
+    {
+      "id": 5,
+      "category": "transition",
+      "importance": 4,
+      "duration_s": 3,
+      "prompt": "A slow dolly shot pulling back from the canvas. The robot steps away, wiping paint smudges from its lens, and gazes out toward the horizon where a faint, golden line appears on the water.",
+      "full_prompt": "A slow dolly shot pulling back from the canvas. The robot steps away, wiping paint smudges from its lens, and gazes out toward the horizon where a faint, golden line appears on the water.. Style: cinematic realism with warm sunrise lighting and soft volumetric fog",
+      "tier": "premium",
+      "exp_uplift": 0.17,
+      "img": "film/shot5.jpg",
+      "score": 5.0,
+      "reason": "The robot and sunrise lighting are present, but the canvas, dolly pull-back, lens-wiping action, and water horizon are missing. The image is a static medium shot rather than a slow dolly pull-back."
+    },
+    {
+      "id": 6,
+      "category": "action",
+      "importance": 5,
+      "duration_s": 4,
+      "prompt": "The robot raises its brush one last time, painting a broad horizontal stroke of radiant gold and pink across the canvas. The sun rises over the sea, its actual light blending with the painted horizon, filling the scene with warm, hopeful glow.",
+      "full_prompt": "The robot raises its brush one last time, painting a broad horizontal stroke of radiant gold and pink across the canvas. The sun rises over the sea, its actual light blending with the painted horizon, filling the scene with warm, hopeful glow.. Style: cinematic realism with warm sunrise lighting and soft volumetric fog",
+      "tier": "cheap",
+      "exp_uplift": -0.55,
+      "img": "film/shot6.jpg",
+      "score": 5.0,
+      "reason": "A human painter, not a robot, is shown applying a broad horizontal stroke of gold and pink across a canvas at sunrise over the sea. The setting, action, composition, lighting, and volumetric fog match the prompt well, but the required subject (robot) is missing, capping adherence at 4 and overall score at 5."
+    },
+    {
+      "id": 7,
+      "category": "title",
+      "importance": 5,
+      "duration_s": 3,
+      "prompt": "The final frame freezes on the completed canvas, now a vivid seascape of blue waves and golden sunrise. The robot stands silhouetted against the new light, the lighthouse beam sweeping across the calm water. Text fades in: 'The Sea Learned to Shine.'",
+      "full_prompt": "The final frame freezes on the completed canvas, now a vivid seascape of blue waves and golden sunrise. The robot stands silhouetted against the new light, the lighthouse beam sweeping across the calm water. Text fades in: 'The Sea Learned to Shine.'. Style: cinematic realism with warm sunrise lighting and soft volumetric fog",
+      "tier": "premium",
+      "exp_uplift": 0.55,
+      "img": "film/shot7.jpg",
+      "score": 7.0,
+      "reason": "The robot-lighthouse stands in the sea at sunrise with volumetric fog and a sweeping beam, matching most of the scene. However, the prompt requires a completed canvas depicting a vivid seascape of blue waves and golden sunrise; the image shows the actual sea rather than a canvas, so a required subject/action is missing. Text is present but ignored per rules."
+    }
+  ]
+}

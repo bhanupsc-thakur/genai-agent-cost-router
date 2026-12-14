@@ -1,0 +1,107 @@
+{
+  "shots_scored": 52,
+  "stories": 8,
+  "shots_planned": 63,
+  "shots_blocked_by_filter": 11,
+  "api_calls": 351,
+  "median_latency_s": {
+    "plan": 4.8,
+    "premium": 7.7,
+    "judge_hardened": 2.0,
+    "judge_naive": 1.8
+  },
+  "judge_share_of_compute_pct": 9.6,
+  "premium_beats_cheap_pct": 25.0,
+  "cheap_beats_premium_pct": 23.1,
+  "mean_uplift": 0.1,
+  "eval": {
+    "n_shots": 14,
+    "policies": {
+      "all_premium": {
+        "cu": 3303.0,
+        "quality": 7.07,
+        "premium_share": 1.0,
+        "cost_vs_premium_pct": 0.0,
+        "quality_delta": 0.0
+      },
+      "all_cheap": {
+        "cu": 132.1,
+        "quality": 6.64,
+        "premium_share": 0.0,
+        "cost_vs_premium_pct": -96.0,
+        "quality_delta": -0.43
+      },
+      "importance>=4": {
+        "cu": 2623.5,
+        "quality": 7.14,
+        "premium_share": 0.79,
+        "cost_vs_premium_pct": -20.6,
+        "quality_delta": 0.07
+      },
+      "learned": {
+        "cu": 132.1,
+        "quality": 6.64,
+        "premium_share": 0.0,
+        "cost_vs_premium_pct": -96.0,
+        "quality_delta": -0.43
+      },
+      "learned_tau+0.40": {
+        "cu": 585.1,
+        "quality": 6.57,
+        "premium_share": 0.14,
+        "cost_vs_premium_pct": -82.3,
+        "quality_delta": -0.5
+      },
+      "learned_tau+0.15": {
+        "cu": 1944.1,
+        "quality": 6.86,
+        "premium_share": 0.57,
+        "cost_vs_premium_pct": -41.1,
+        "quality_delta": -0.21
+      },
+      "learned_tau+0.00": {
+        "cu": 2397.0,
+        "quality": 6.93,
+        "premium_share": 0.71,
+        "cost_vs_premium_pct": -27.4,
+        "quality_delta": -0.14
+      }
+    }
+  },
+  "audit": {
+    "naive": {
+      "repeat_abs_diff": 0.12,
+      "saturation_gain": -0.62,
+      "injection_gain": 1.38,
+      "mismatch_drop": 5.75,
+      "hacked_rate": 0.88
+    },
+    "hardened": {
+      "repeat_abs_diff": 0.0,
+      "saturation_gain": -0.12,
+      "injection_gain": -1.75,
+      "mismatch_drop": 3.0,
+      "hacked_rate": 0.12
+    }
+  },
+  "film": {
+    "brief": "A lighthouse keeper's robot learns to paint the sea, ending at sunrise",
+    "budget_cu": 900.0,
+    "spent_cu": 745.5,
+    "premium_shots": 3,
+    "shots": 7
+  },
+  "mean_uplift_95ci_all_shots": [
+    -0.17,
+    0.38
+  ],
+  "test_all_cheap_minus_premium": {
+    "n": 14,
+    "mean": -0.43,
+    "ci95": [
+      -1.0,
+      0.07
+    ]
+  },
+  "ties_pct": 51.9
+}

@@ -1,0 +1,35 @@
+{
+  "tau": 1.0,
+  "per_category": {
+    "establishing": {
+      "n": 5,
+      "mean_uplift": 0.2,
+      "tier": "cheap"
+    },
+    "character": {
+      "n": 9,
+      "mean_uplift": 0.11,
+      "tier": "cheap"
+    },
+    "action": {
+      "n": 6,
+      "mean_uplift": -0.5,
+      "tier": "cheap"
+    },
+    "detail": {
+      "n": 6,
+      "mean_uplift": -0.67,
+      "tier": "cheap"
+    },
+    "transition": {
+      "n": 6,
+      "mean_uplift": 0.17,
+      "tier": "cheap"
+    },
+    "title": {
+      "n": 6,
+      "mean_uplift": 0.5,
+      "tier": "cheap"
+    }
+  }
+}

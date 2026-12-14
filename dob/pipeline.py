@@ -9,6 +9,7 @@ audit   : probe the judge for reward hacking before trusting its scores.
 film    : make a real short under a CU budget with the learned policy.
 """
 import json, os, statistics as st
+from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
@@ -24,24 +25,43 @@ def _jsonl(path):
 def explore(briefs, out_dir, split):
     os.makedirs(f"{out_dir}/frames", exist_ok=True)
     res_path = f"{out_dir}/results.jsonl"
+    done = {r["brief_id"] for r in _jsonl(res_path)} if os.path.exists(res_path) else set()
     for bi, brief in enumerate(briefs):
-        p = agents.plan(brief)
-        for s in p["shots"]:
+        if f"{split}{bi}" in done:
+            continue  # resumable: briefs already explored are skipped
+        for _ in range(3):
+            try:
+                p = agents.plan(brief); break
+            except (ValueError, KeyError) as e:
+                print("  plan retry:", e)
+        def do_shot(s):
             row = {"split": split, "brief": brief, "brief_id": f"{split}{bi}",
                    **{k: s[k] for k in ("id", "category", "importance", "full_prompt")}}
+            try:
+                imgs = {t: nv.generate_image(s["full_prompt"], t, meta={"brief_id": row["brief_id"], "shot": s["id"]})
+                        for t in ("cheap", "premium")}
+            except nv.ImageFailed as e:
+                print(f"  {row['brief_id']} shot {s['id']}: skipped ({e})")
+                return None
             for tier in ("cheap", "premium"):
-                img = nv.generate_image(s["full_prompt"], tier, seed=bi * 100 + s["id"],
-                                        meta={"brief_id": row["brief_id"], "shot": s["id"]})
+                img = imgs[tier]
                 img.info["src_prompt"] = s["full_prompt"]
                 fn = f"frames/{row['brief_id']}_s{s['id']}_{tier}.jpg"
                 img.save(f"{out_dir}/{fn}", quality=90)
                 score, reason = agents.judge(img, s["full_prompt"])
                 row[f"{tier}_score"], row[f"{tier}_reason"], row[f"{tier}_img"] = score, reason, fn
             row["uplift"] = row["premium_score"] - row["cheap_score"]
-            with open(res_path, "a") as f:
-                f.write(json.dumps(row) + "\n")
             print(f"  {row['brief_id']} shot {s['id']:>2} {s['category']:<12} "
                   f"cheap {row['cheap_score']:.1f}  premium {row['premium_score']:.1f}")
+            return row
+
+        with ThreadPoolExecutor(max_workers=3) as ex:  # ~3 shots in flight stays under 40 RPM
+            rows = [r for r in ex.map(do_shot, p["shots"]) if r]
+        skipped = len(p["shots"]) - len(rows)
+        with open(f"{out_dir}/skips.jsonl", "a") as f:
+            f.write(json.dumps({"brief_id": f"{split}{bi}", "shots": len(p["shots"]), "skipped": skipped}) + "\n")
+        with open(res_path, "a") as f:  # write a whole brief at once so resume is clean
+            f.writelines(json.dumps(r) + "\n" for r in rows)
 
 
 # ------------------------------------------------------------------ learn
@@ -70,6 +90,15 @@ def evaluate(out_dir, split="test"):
         "importance>=4": lambda r: "premium" if r["importance"] >= 4 else "cheap",
         "learned": lambda r: pol[r["category"]]["tier"],
     }
+    # Sweep the "is premium worth it" bar to trace the full cost/quality curve.
+    train = [r for r in _jsonl(f"{out_dir}/results.jsonl") if r["split"] == "train"]
+    up = defaultdict(list)
+    for r in train:
+        up[r["category"]].append(r["uplift"])
+    mean_up = {c: st.mean(v) for c, v in up.items()}
+    for tau in (0.4, 0.15, 0.0):
+        policies[f"learned_tau{tau:+.2f}"] = (lambda t: lambda r: "premium"
+                                              if mean_up.get(r["category"], 9) >= t else "cheap")(tau)
     out = {}
     for name, f in policies.items():
         tiers = [f(r) for r in rows]

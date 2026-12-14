@@ -11,7 +11,7 @@ def to_video(out_dir, name="film"):
     for i, s in enumerate(shots):
         d = s.get("duration_s", 3)
         frames = int(d * FPS)
-        inputs += ["-loop", "1", "-t", str(d), "-i", f"{out_dir}/{s['img']}"]
+        inputs += ["-i", f"{out_dir}/{s['img']}"]  # one frame in; zoompan makes d*FPS frames
         zoom = "min(zoom+0.0009,1.12)" if i % 2 == 0 else "if(eq(on,0),1.12,max(zoom-0.0009,1.0))"
         filters.append(f"[{i}:v]scale=2048:-2,zoompan=z='{zoom}':d={frames}:"
                        f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1024x576:fps={FPS},"
